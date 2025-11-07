@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Eco Mail Awareness",
+  "version": "1.0",
+  "description": "Estimate your daily email CO₂ and get eco tips instantly.",
+  "action": {
+    "default_popup": "pp.html",
+    "default_title": "Eco Mail Awareness"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "permissions": []
+}

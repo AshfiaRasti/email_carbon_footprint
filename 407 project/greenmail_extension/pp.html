@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Eco Mail Awareness</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 12px; width: 260px; background: #f4fff4; }
+    h3 { color: #2b8a3e; margin-bottom: 10px; }
+    label { font-size: 13px; display: block; margin-top: 6px; }
+    input, button { width: 100%; padding: 7px; margin-top: 3px; box-sizing: border-box; }
+    button { background: #2b8a3e; color: #fff; border: none; border-radius: 4px; margin-top: 8px; cursor: pointer; }
+    button:hover { background: #237232; }
+    .result { margin-top: 8px; font-size: 13px; color: #222; }
+    .tip { font-size: 12px; color: #555; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h3>🌿 Eco Mail Awareness</h3>
+  <label>Emails sent per day</label>
+  <input type="number" id="sent" value="20" min="0" />
+  <label>Emails received per day</label>
+  <input type="number" id="received" value="80" min="0" />
+  <label>Avg attachments per email</label>
+  <input type="number" id="attachments" value="0" step="0.1" min="0"/>
+  <label>Avg attachment size (MB)</label>
+  <input type="number" id="mb" value="0" step="0.1" min="0"/>
+  <button id="calc">Calculate CO₂</button>
+  <div id="result" class="result"></div>
+  <div class="tip">Tip: Use cloud links and delete old emails to reduce footprint.</div>
+
+  <script src="pp.js"></script>
+</body>
+</html>
